@@ -7,7 +7,7 @@
 
 I'm a software engineer at **Trilogy Innovations (CodeNation)**, where I build LLM-backed pipelines and the platforms around them. Before that I did computer vision research at Ahmedabad University, measuring how athletes move from a single camera.
 
-**Now:** building an AI-assisted hiring assessment, where candidates solve a real problem with an AI coding assistant and LLM judges score each session for reviewers.
+**Now:** building [Interview Coach](https://dhairya0609.github.io/interview-coach/), an AI interviewer for coding and system-design rounds that scores you for your target level and replays the round with coaching notes.
 
 ### Publications
 
