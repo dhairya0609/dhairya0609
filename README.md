@@ -5,31 +5,15 @@
   </picture>
 </a>
 
-I'm a software engineer at **Trilogy Innovations (CodeNation)**, building LLM-backed pipelines and the platforms around them: an AI-assisted coding assessment that has screened 8,000+ candidates, and a pipeline that turns lesson scripts into narrated, interactive videos (150+ lessons). Before that I did computer vision research at Ahmedabad University, with papers at IEEE ICASSP and Springer.
+I'm a software engineer at **Trilogy Innovations (CodeNation)**, where I build LLM-backed pipelines and the platforms around them. Before that I did computer vision research at Ahmedabad University, measuring how athletes move from a single camera.
 
-**Building now:** [Interview Coach](https://dhairya0609.github.io/interview-coach/), an AI interviewer for coding and system-design rounds that replays your round with coaching notes on the timeline.
-
-### Projects
-
-| Project | What it is | Links |
-|---|---|---|
-| **Interview Coach** | AI interviewer: runs your code against tests, asks follow-ups and a mid-round change, scores you for SDE-1/2/3, then replays the round with coaching moments. *TypeScript, Claude* | [Sample round](https://dhairya0609.github.io/interview-coach/) (code private) |
-| **GoRemote** | Write Go in the browser and run it on a remote sandbox: syntax-tree safety check, worker queue, CPU, memory and time limits. *Go, Docker, nginx* | [Live](https://goremote-playground.onrender.com/) · [Code](https://github.com/dhairya0609/GoRemote) |
-| **Live Translator** | Live speech and text translation that keeps the conversation's context, with a face-to-face mode and summaries. *TypeScript, Deepgram, Gemini* | [Live](https://live-translator-app.onrender.com/) · [Code](https://github.com/dhairya0609/Real-Time-Speech-Translator) |
-| **Low-level design in C++** | LLD interview problems worked step by step from requirements to code. | [Code](https://github.com/dhairya0609/low-level-design) |
+**Now:** building an AI-assisted hiring assessment, where candidates solve a real problem with an AI coding assistant and LLM judges score each session for reviewers.
 
 ### Publications
 
-- *Single-Camera Barbell Trajectory Analysis for the Snatch Lift.* SN Computer Science (Springer), 2026. [Paper](https://link.springer.com/article/10.1007/s42979-026-04875-z) · [Code](https://github.com/dhairya0609/Barbell-Trajectory-Tracking-for-Performance-Analysis-During-Snatch-Movement-in-Weightlifting)
-- *Predicting Biomechanical Risk Factors for Division-I Women's Basketball Athletes.* IEEE ICASSP, 2025. YOLO detection of six landing-error risk factors, 0.879 mAP@0.5. [Paper](https://ieeexplore.ieee.org/document/10887636) · [Code](https://github.com/dhairya0609/Predicting-Biomechanical-Risk-Factors-for-Division---I-Women-s-Basketball-Athletes)
+- *Single-Camera Barbell Trajectory Analysis for the Snatch Lift.* SN Computer Science (Springer), 2026. [Paper](https://link.springer.com/article/10.1007/s42979-026-04875-z)
+- *Predicting Biomechanical Risk Factors for Division-I Women's Basketball Athletes.* IEEE ICASSP, 2025. [Paper](https://ieeexplore.ieee.org/document/10887636)
 - *Barbell Trajectory Tracking for Performance Analysis During Snatch Movement in Weightlifting.* ISACE (Springer LNCS), 2025. [Paper](https://link.springer.com/chapter/10.1007/978-3-032-06167-6_17)
-
-### Stack
-
-**Languages:** Python, TypeScript, JavaScript, C++, SQL<br>
-**AI:** LLM agents, multi-agent systems, RAG, MCP, Claude Code, LangChain, LangGraph, PyTorch, OpenCV, YOLO<br>
-**Backend and cloud:** Node.js, Express, Next.js, React, AWS (ECS Fargate, Lambda, SQS, EC2, S3), Docker<br>
-**Data:** PostgreSQL, Supabase, MySQL, MongoDB
 
 ### Writing
 
@@ -42,6 +26,12 @@ I'm a software engineer at **Trilogy Innovations (CodeNation)**, building LLM-ba
 
 [More on Medium →](https://medium.com/@dhairyashah693)
 
-### Get in touch
+### Tools I use
 
-[Portfolio](https://dhairya-shah.onrender.com/) · [Resume](https://dhairya-shah.onrender.com/resume/) · [Email](mailto:dhairyashah693@gmail.com) · [Book a call](https://cal.com/dhairya-shah) · [LinkedIn](https://www.linkedin.com/in/dhairyashah03/) · [LeetCode](https://leetcode.com/u/dhairya_03/) · [Codeforces](https://codeforces.com/profile/dhairya_3)
+[![Tools](https://skillicons.dev/icons?i=py,ts,js,cpp,react,nextjs,nodejs,express,tailwind,postgres,mongodb,supabase,aws,docker,pytorch,tensorflow,opencv,git&perline=9)](https://dhairya-shah.onrender.com/#stack)
+
+Plus Claude Code, LangChain and LangGraph for LLM work, and YOLO for detection.
+
+### Elsewhere
+
+[Portfolio](https://dhairya-shah.onrender.com/) · [Resume](https://dhairya-shah.onrender.com/resume/) · [LinkedIn](https://www.linkedin.com/in/dhairyashah03/) · [Medium](https://medium.com/@dhairyashah693) · [LeetCode](https://leetcode.com/u/dhairya_03/) · [Codeforces](https://codeforces.com/profile/dhairya_3) · [Email](mailto:dhairyashah693@gmail.com)
